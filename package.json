@@ -1,0 +1,17 @@
+{
+    "name": "com.mmelooch.forgenpc",
+    "displayName": "ForgeNPC",
+    "version": "1.2.0",
+    "description": "Author NPC brains from steps, senses, and reactions. No preset routes.",
+    "author": {
+        "name": "Miguel Melo Ochoa",
+        "url": ""
+    },
+    "unity": "6000.0",
+    "keywords": [
+        "npc",
+        "ai",
+        "behavior",
+        "editor"
+    ]
+}
